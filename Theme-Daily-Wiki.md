@@ -10,3 +10,6 @@ widget:
   title: 关于本站
   content: <p>替换为你的网站简介</p>
 ```
+
+---
+> ps: wiki仍在更新中...
