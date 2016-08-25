@@ -32,5 +32,16 @@ footer: 你要自定义的内容（支持HTML标签）
 ```
 
 <br>
+## 如何修改「与我联系」栏目中的内容？
+编辑站点的 `_config.yml`，添加或修改 `social` 字段：
+```
+social:
+  github: https://github.com/yourid
+  weibo: http://weibo.com/yourid
+  mail: mailto:yourmail@gmail.com
+  twitter: https://twitter.com/yourid
+```
+
+<br>
 ---
 > ps: wiki仍在更新中...
