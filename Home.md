@@ -44,4 +44,5 @@ social:
 
 <br>
 ---
-> ps: wiki仍在更新中...
+> wiki仍在更新中...  
+> [我的 _config.yml 示例 ](https://github.com/Hinpc/hexo-blog-generator/blob/master/_config.yml)
