@@ -12,5 +12,11 @@ Welcome to the hexo-theme-Daily wiki!
 ## 如何修改「与我联系」栏目中的内容？
 :point_right: [How to modify socail fields ?](https://github.com/GallenHu/hexo-theme-Daily/wiki/socail_%E7%A4%BE%E4%BA%A4)
 
+## 如何为文章添加首页预览图？
+:point_right:[How to configure preview photo in homepage ?](https://github.com/GallenHu/hexo-theme-Daily/wiki/PreviewPhoto_%E9%A6%96%E9%A1%B5%E9%A2%84%E8%A7%88%E5%9B%BE)
+
 ## _config.yml 示例
-:point_right: [https://github.com/Hinpc/hexo-blog-generator/blob/master/_config.yml](https://github.com/Hinpc/hexo-blog-generator/blob/master/_config.yml)
+:point_right: [_config.yml example](https://github.com/Hinpc/hexo-blog-generator/blob/master/_config.yml)
+
+## 文章模板示例
+:point_right: [Article template](https://github.com/GallenHu/hexo-theme-Daily/wiki/Hexo-Post-template)
