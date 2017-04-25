@@ -15,6 +15,9 @@ Welcome to the hexo-theme-Daily wiki!
 ## 如何为文章添加首页预览图？
 :point_right:[How to configure preview photo in homepage ?](https://github.com/GallenHu/hexo-theme-Daily/wiki/PreviewPhoto_%E9%A6%96%E9%A1%B5%E9%A2%84%E8%A7%88%E5%9B%BE)
 
+## 如何右上角自定义导航栏？
+:point_right:[How to customize the navigation bar ?](https://github.com/GallenHu/hexo-theme-Daily/wiki/navigation_%E5%AF%BC%E8%88%AA%E6%A0%8F)
+
 ## _config.yml 示例
 :point_right: [_config.yml example](https://github.com/Hinpc/hexo-blog-generator/blob/master/_config.yml)
 
