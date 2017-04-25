@@ -1,4 +1,4 @@
-## 如何右上角自定义导航栏？
+## 如何自定义右上角导航栏？
 
 How to customize the navigation bar ?
 
