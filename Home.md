@@ -23,3 +23,10 @@ Welcome to the hexo-theme-Daily wiki!
 
 ## 文章模板示例
 :point_right: [Article template](https://github.com/GallenHu/hexo-theme-Daily/wiki/Hexo-Post-template)
+
+## Demo 站点源码
+(他部署在**二级目录**，请注意`_config.yml`中`url`和`root`的配置)
+
+:point_right: Source code of Demo site:
+
+https://github.com/Hinpc/Daily
